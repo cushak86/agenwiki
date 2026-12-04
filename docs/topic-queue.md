@@ -89,8 +89,8 @@
 | [x] (2026-11-21) | online-biz-tax-basics | business | 온라인 사업자 세금 기초 | 스마트스토어·쓰로용·SNS 판매 세무 |
 | [x] (2026-12-03) | disaster-basic-income | welfare | 재난지원금 신청 | 자연재해·사회재난 지원금 |
 | [x] (2026-12-03) | military-pension-credit | income | 군 복무 국민연금 크레딧 | 병역 복무기간 연금 인정 신청 |
-| [ ] | home-energy-loan | finance | 주택에너지효율화 대출 | 단열개선·저이율 대출 |
-| [ ] | social-enterprise-support | business | 사회적기업 인증·지원 | 인건비·사업개발비 지원 |
+| [x] (2026-12-04) | home-energy-loan | finance | 주택에너지효율화 대출 | 단열개선·저이율 대출 |
+| [x] (2026-12-04) | social-enterprise-support | business | 사회적기업 인증·지원 | 인건비·사업개발비 지원 |
 | [ ] | childcare-fee-subsidy | welfare | 보육료 지원 어린이집 무상보육 | 연령별 보육료 지원단가 |
 | [ ] | worker-housing-loan | finance | 근로자 주택구입·전세자금 대출 | 근로복지공단 주거안정 |
 | [ ] | small-biz-energy-subsidy | business | 소상공인 전기요금 지원 | 전기요금 특별지원 |
