@@ -94,10 +94,10 @@
 | [x] (2026-12-05) | childcare-fee-subsidy | welfare | 보육료 지원 어린이집 무상보육 | 연령별 보육료 지원단가 |
 | [-] (근로자 주택자금이 2014년 디딜돌대출·버팀목전세대출로 통합, didimdol-mortgage·beotimmok-jeonse-loan과 중복) | worker-housing-loan | finance | 근로자 주택구입·전세자금 대출 | 근로복지공단 주거안정 |
 | [-] (전기요금 특별지원 2025.12.31 종료, 2026년은 경영안정 바우처로 통합, small-business-management-voucher와 중복) | small-biz-energy-subsidy | business | 소상공인 전기요금 지원 | 전기요금 특별지원 |
-| [ ] | elderly-transportation-card | welfare | 노인 교통비 지원 | 65세 이상 교통비 감면·무료 |
+| [x] (2026-12-06) | elderly-transportation-card | welfare | 노인 교통비 지원 | 65세 이상 교통비 감면·무료 |
 | [x] (2026-12-05) | workplace-harassment-relief | income | 직장내 괴롭힘 신고·구제 | 근로기준법 괴롭힘 신고 절차 |
 | [ ] | multicultural-family-support | welfare | 다문화가족 지원 | 통번역·언어교육·생활지원 |
-| [ ] | cooperative-startup-support | business | 협동조합 창업 지원 | 사회적협동조합 설립·운영지원 |
+| [x] (2026-12-06) | cooperative-startup-support | business | 협동조합 창업 지원 | 사회적협동조합 설립·운영지원 |
 | [ ] | baby-diaper-formula-support | welfare | 기저귀·조제분유 지원 | 영아가구 양육 물품 바우처 |
 | [ ] | senior-continued-employment-subsidy | income | 고령자 계속고용장려금 | 60세 이상 계속고용 사업주 지원금 |
 | [ ] | housing-pension | finance | 주택연금 가입조건·수령액 | HF 주택연금 역모기지 |
