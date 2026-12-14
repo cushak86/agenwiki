@@ -96,10 +96,10 @@
 | [-] (전기요금 특별지원 2025.12.31 종료, 2026년은 경영안정 바우처로 통합, small-business-management-voucher와 중복) | small-biz-energy-subsidy | business | 소상공인 전기요금 지원 | 전기요금 특별지원 |
 | [x] (2026-12-06) | elderly-transportation-card | welfare | 노인 교통비 지원 | 65세 이상 교통비 감면·무료 |
 | [x] (2026-12-05) | workplace-harassment-relief | income | 직장내 괴롭힘 신고·구제 | 근로기준법 괴롭힘 신고 절차 |
-| [ ] | multicultural-family-support | welfare | 다문화가족 지원 | 통번역·언어교육·생활지원 |
+| [x] (2026-12-14) | multicultural-family-support | welfare | 다문화가족 지원 | 통번역·언어교육·생활지원 |
 | [x] (2026-12-06) | cooperative-startup-support | business | 협동조합 창업 지원 | 사회적협동조합 설립·운영지원 |
 | [ ] | baby-diaper-formula-support | welfare | 기저귀·조제분유 지원 | 영아가구 양육 물품 바우처 |
-| [ ] | senior-continued-employment-subsidy | income | 고령자 계속고용장려금 | 60세 이상 계속고용 사업주 지원금 |
+| [x] (2026-12-14) | senior-continued-employment-subsidy | income | 고령자 계속고용장려금 | 60세 이상 계속고용 사업주 지원금 |
 | [ ] | housing-pension | finance | 주택연금 가입조건·수령액 | HF 주택연금 역모기지 |
 | [ ] | export-voucher | business | 수출바우처 사업 | 중소기업 수출 지원 바우처 |
 | [ ] | child-care-service | welfare | 아이돌봄서비스 | 맞볌이·다자녀 가정 돌봄 지원 |
@@ -108,3 +108,13 @@
 | [ ] | youth-mental-health-voucher | welfare | 청년마음건강바우처 | 심리상담 비용 지원 |
 | [ ] | pregnancy-health-voucher | income | 임신출산 진료비 바우처 | 국민행복카드 임신바우처 |
 | [ ] | disaster-insurance-support | finance | 풍수해·지진재해보험 보험료 지원 | 정부 보험료 보조 |
+| [ ] | medical-aid | welfare | 의료급여 수급자격 | 1·2종 선정기준·본인부담 |
+| [ ] | employment-retention-subsidy | income | 고용유지지원금 | 휴업·휴직 수당 지원 비율·한도 |
+| [ ] | jeonse-deposit-guarantee | finance | 전세보증금반환보증 | HUG 보증료·가입 조건·보증료 지원 |
+| [ ] | parental-leave-replacement-subsidy | business | 육아휴직 대체인력지원금 | 대체인력·업무분담 지원금 (사업주) |
+| [ ] | education-benefit | welfare | 교육급여 교육활동지원비 | 초중고 학년별 지원액·신청 기간 |
+| [ ] | artist-platform-worker-employment-insurance | income | 예술인·노무제공자 고용보험 | 가입 요건·구직급여 |
+| [ ] | low-income-pension-premium-support | finance | 저소득 지역가입자 연금보험료 지원 | 납부재개자 보험료 지원 (시행 여부 확인 후 작성) |
+| [ ] | initial-startup-package | business | 초기창업패키지 | 창업 3년 이내 사업화 자금·모집 일정 |
+| [ ] | national-health-screening | welfare | 국가건강검진 대상 | 일반·암검진 주기·본인부담 |
+| [ ] | smart-factory-support | business | 스마트공장 구축 지원 | 중소기업 정부지원 비율·신청 |
