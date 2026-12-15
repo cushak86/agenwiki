@@ -98,9 +98,9 @@
 | [x] (2026-12-05) | workplace-harassment-relief | income | 직장내 괴롭힘 신고·구제 | 근로기준법 괴롭힘 신고 절차 |
 | [x] (2026-12-14) | multicultural-family-support | welfare | 다문화가족 지원 | 통번역·언어교육·생활지원 |
 | [x] (2026-12-06) | cooperative-startup-support | business | 협동조합 창업 지원 | 사회적협동조합 설립·운영지원 |
-| [ ] | baby-diaper-formula-support | welfare | 기저귀·조제분유 지원 | 영아가구 양육 물품 바우처 |
+| [x] (2026-12-15) | baby-diaper-formula-support | welfare | 기저귀·조제분유 지원 | 영아가구 양육 물품 바우처 |
 | [x] (2026-12-14) | senior-continued-employment-subsidy | income | 고령자 계속고용장려금 | 60세 이상 계속고용 사업주 지원금 |
-| [ ] | housing-pension | finance | 주택연금 가입조건·수령액 | HF 주택연금 역모기지 |
+| [x] (2026-12-15) | housing-pension | finance | 주택연금 가입조건·수령액 | HF 주택연금 역모기지 |
 | [ ] | export-voucher | business | 수출바우처 사업 | 중소기업 수출 지원 바우처 |
 | [ ] | child-care-service | welfare | 아이돌봄서비스 | 맞볌이·다자녀 가정 돌봄 지원 |
 | [ ] | farm-pension | finance | 농지연금 가입·수령 | 한국농어촌공사 역모기지 |
