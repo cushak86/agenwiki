@@ -101,8 +101,8 @@
 | [x] (2026-12-15) | baby-diaper-formula-support | welfare | 기저귀·조제분유 지원 | 영아가구 양육 물품 바우처 |
 | [x] (2026-12-14) | senior-continued-employment-subsidy | income | 고령자 계속고용장려금 | 60세 이상 계속고용 사업주 지원금 |
 | [x] (2026-12-15) | housing-pension | finance | 주택연금 가입조건·수령액 | HF 주택연금 역모기지 |
-| [ ] | export-voucher | business | 수출바우처 사업 | 중소기업 수출 지원 바우처 |
-| [ ] | child-care-service | welfare | 아이돌봄서비스 | 맞볌이·다자녀 가정 돌봄 지원 |
+| [x] (2026-12-16) | export-voucher | business | 수출바우처 사업 | 중소기업 수출 지원 바우처 |
+| [x] (2026-12-16) | child-care-service | welfare | 아이돌봄서비스 | 맞볌이·다자녀 가정 돌봄 지원 |
 | [ ] | farm-pension | finance | 농지연금 가입·수령 | 한국농어촌공사 역모기지 |
 | [ ] | workplace-innovation-consulting | business | 일터혁신 컨설팅 | 노동환경개선 무료 컨설팅 |
 | [ ] | youth-mental-health-voucher | welfare | 청년마음건강바우처 | 심리상담 비용 지원 |
