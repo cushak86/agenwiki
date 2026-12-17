@@ -103,8 +103,8 @@
 | [x] (2026-12-15) | housing-pension | finance | 주택연금 가입조건·수령액 | HF 주택연금 역모기지 |
 | [x] (2026-12-16) | export-voucher | business | 수출바우처 사업 | 중소기업 수출 지원 바우처 |
 | [x] (2026-12-16) | child-care-service | welfare | 아이돌봄서비스 | 맞볌이·다자녀 가정 돌봄 지원 |
-| [ ] | farm-pension | finance | 농지연금 가입·수령 | 한국농어촌공사 역모기지 |
-| [ ] | workplace-innovation-consulting | business | 일터혁신 컨설팅 | 노동환경개선 무료 컨설팅 |
+| [x] (2026-12-17) | farm-pension | finance | 농지연금 가입·수령 | 한국농어촌공사 역모기지 |
+| [x] (2026-12-17) | workplace-innovation-consulting | business | 일터혁신 컨설팅 | 노동환경개선 무료 컨설팅 |
 | [ ] | youth-mental-health-voucher | welfare | 청년마음건강바우처 | 심리상담 비용 지원 |
 | [ ] | pregnancy-health-voucher | income | 임신출산 진료비 바우처 | 국민행복카드 임신바우처 |
 | [ ] | disaster-insurance-support | finance | 풍수해·지진재해보험 보험료 지원 | 정부 보험료 보조 |
