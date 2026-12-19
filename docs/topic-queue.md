@@ -107,8 +107,8 @@
 | [x] (2026-12-17) | workplace-innovation-consulting | business | 일터혁신 컨설팅 | 노동환경개선 무료 컨설팅 |
 | [x] (2026-12-18) | youth-mental-health-voucher | welfare | 청년마음건강바우처 | 심리상담 비용 지원 |
 | [x] (2026-12-18) | pregnancy-health-voucher | income | 임신출산 진료비 바우처 | 국민행복카드 임신바우처 |
-| [ ] | disaster-insurance-support | finance | 풍수해·지진재해보험 보험료 지원 | 정부 보험료 보조 |
-| [ ] | medical-aid | welfare | 의료급여 수급자격 | 1·2종 선정기준·본인부담 |
+| [x] (2026-12-19) | disaster-insurance-support | finance | 풍수해·지진재해보험 보험료 지원 | 정부 보험료 보조 |
+| [x] (2026-12-19) | medical-aid | welfare | 의료급여 수급자격 | 1·2종 선정기준·본인부담 |
 | [ ] | employment-retention-subsidy | income | 고용유지지원금 | 휴업·휴직 수당 지원 비율·한도 |
 | [ ] | jeonse-deposit-guarantee | finance | 전세보증금반환보증 | HUG 보증료·가입 조건·보증료 지원 |
 | [ ] | parental-leave-replacement-subsidy | business | 육아휴직 대체인력지원금 | 대체인력·업무분담 지원금 (사업주) |
@@ -118,3 +118,13 @@
 | [ ] | initial-startup-package | business | 초기창업패키지 | 창업 3년 이내 사업화 자금·모집 일정 |
 | [ ] | national-health-screening | welfare | 국가건강검진 대상 | 일반·암검진 주기·본인부담 |
 | [ ] | smart-factory-support | business | 스마트공장 구축 지원 | 중소기업 정부지원 비율·신청 |
+| [ ] | self-sufficiency-work | income | 자활근로 참여 | 자활급여 유형별 단가·참여 자격 |
+| [ ] | unemployment-pension-credit | income | 국민연금 실업크레딧 | 구직급여 수급 기간 연금보험료 지원 |
+| [ ] | youth-work-experience | income | 청년 일경험 지원사업 | 참여수당·기업 지원 (2027 시행 여부 확인 후 작성) |
+| [ ] | monthly-rent-tax-credit | finance | 월세 세액공제 | 무주택 세대주 공제율·한도 (연말정산 시기, youth-monthly-rent와 구분) |
+| [ ] | pension-savings-tax-credit | finance | 연금저축 IRP 세액공제 | 납입 한도·공제율 |
+| [ ] | didimseed-account | finance | 디딤씨앗통장 | 아동발달지원계좌 정부 매칭 |
+| [ ] | kosmes-policy-fund | business | 중진공 정책자금 | 중소기업 창업기반·신시장 자금 융자 (semas-policy-fund와 구분) |
+| [ ] | re-startup-package | business | 재도전성공패키지 | 재창업 사업화 지원 (hope-return-package와 구분) |
+| [ ] | postpartum-care-voucher | welfare | 산모·신생아 건강관리 지원 | 산후도우미 바우처 본인부담·기간 |
+| [ ] | infertility-treatment-support | welfare | 난임부부 시술비 지원 | 회차·금액·소득기준 |
