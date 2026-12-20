@@ -109,8 +109,8 @@
 | [x] (2026-12-18) | pregnancy-health-voucher | income | 임신출산 진료비 바우처 | 국민행복카드 임신바우처 |
 | [x] (2026-12-19) | disaster-insurance-support | finance | 풍수해·지진재해보험 보험료 지원 | 정부 보험료 보조 |
 | [x] (2026-12-19) | medical-aid | welfare | 의료급여 수급자격 | 1·2종 선정기준·본인부담 |
-| [ ] | employment-retention-subsidy | income | 고용유지지원금 | 휴업·휴직 수당 지원 비율·한도 |
-| [ ] | jeonse-deposit-guarantee | finance | 전세보증금반환보증 | HUG 보증료·가입 조건·보증료 지원 |
+| [x] (2026-12-20) | employment-retention-subsidy | income | 고용유지지원금 | 휴업·휴직 수당 지원 비율·한도 |
+| [x] (2026-12-20) | jeonse-deposit-guarantee | finance | 전세보증금반환보증 | HUG 보증료·가입 조건·보증료 지원 |
 | [ ] | parental-leave-replacement-subsidy | business | 육아휴직 대체인력지원금 | 대체인력·업무분담 지원금 (사업주) |
 | [ ] | education-benefit | welfare | 교육급여 교육활동지원비 | 초중고 학년별 지원액·신청 기간 |
 | [ ] | artist-platform-worker-employment-insurance | income | 예술인·노무제공자 고용보험 | 가입 요건·구직급여 |
