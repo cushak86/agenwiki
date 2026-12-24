@@ -115,8 +115,8 @@
 | [x] (2026-12-21) | education-benefit | welfare | 교육급여 교육활동지원비 | 초중고 학년별 지원액·신청 기간 |
 | [x] (2026-12-23) | artist-platform-worker-employment-insurance | income | 예술인·노무제공자 고용보험 | 가입 요건·구직급여 |
 | [x] (2026-12-23) | low-income-pension-premium-support | finance | 저소득 지역가입자 연금보험료 지원 | 납부재개자 보험료 지원 (시행 여부 확인 후 작성) |
-| [ ] | initial-startup-package | business | 초기창업패키지 | 창업 3년 이내 사업화 자금·모집 일정 |
-| [ ] | national-health-screening | welfare | 국가건강검진 대상 | 일반·암검진 주기·본인부담 |
+| [x] (2026-12-24) | initial-startup-package | business | 초기창업패키지 | 창업 3년 이내 사업화 자금·모집 일정 |
+| [x] (2026-12-24) | national-health-screening | welfare | 국가건강검진 대상 | 일반·암검진 주기·본인부담 |
 | [ ] | smart-factory-support | business | 스마트공장 구축 지원 | 중소기업 정부지원 비율·신청 |
 | [ ] | self-sufficiency-work | income | 자활근로 참여 | 자활급여 유형별 단가·참여 자격 |
 | [ ] | unemployment-pension-credit | income | 국민연금 실업크레딧 | 구직급여 수급 기간 연금보험료 지원 |
