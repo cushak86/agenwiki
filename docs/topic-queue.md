@@ -117,8 +117,8 @@
 | [x] (2026-12-23) | low-income-pension-premium-support | finance | 저소득 지역가입자 연금보험료 지원 | 납부재개자 보험료 지원 (시행 여부 확인 후 작성) |
 | [x] (2026-12-24) | initial-startup-package | business | 초기창업패키지 | 창업 3년 이내 사업화 자금·모집 일정 |
 | [x] (2026-12-24) | national-health-screening | welfare | 국가건강검진 대상 | 일반·암검진 주기·본인부담 |
-| [ ] | smart-factory-support | business | 스마트공장 구축 지원 | 중소기업 정부지원 비율·신청 |
-| [ ] | self-sufficiency-work | income | 자활근로 참여 | 자활급여 유형별 단가·참여 자격 |
+| [x] (2026-12-25) | smart-factory-support | business | 스마트공장 구축 지원 | 중소기업 정부지원 비율·신청 |
+| [x] (2026-12-25) | self-sufficiency-work | income | 자활근로 참여 | 자활급여 유형별 단가·참여 자격 |
 | [ ] | unemployment-pension-credit | income | 국민연금 실업크레딧 | 구직급여 수급 기간 연금보험료 지원 |
 | [ ] | youth-work-experience | income | 청년 일경험 지원사업 | 참여수당·기업 지원 (2027 시행 여부 확인 후 작성) |
 | [ ] | monthly-rent-tax-credit | finance | 월세 세액공제 | 무주택 세대주 공제율·한도 (연말정산 시기, youth-monthly-rent와 구분) |
@@ -128,3 +128,13 @@
 | [ ] | re-startup-package | business | 재도전성공패키지 | 재창업 사업화 지원 (hope-return-package와 구분) |
 | [ ] | postpartum-care-voucher | welfare | 산모·신생아 건강관리 지원 | 산후도우미 바우처 본인부담·기간 |
 | [ ] | infertility-treatment-support | welfare | 난임부부 시술비 지원 | 회차·금액·소득기준 |
+| [ ] | disabled-child-allowance | welfare | 장애수당·장애아동수당 | 대상·지급액·신청 (disability-pension과 구분) |
+| [ ] | dementia-treatment-support | welfare | 치매치료관리비 지원 | 지원 한도·소득기준·신청 |
+| [ ] | child-meal-card | welfare | 아동급식카드 | 지원 대상·지자체별 단가·신청 |
+| [ ] | technology-guarantee | business | 기술보증기금 보증 | 기술평가보증 한도·보증료 (regional-credit-guarantee와 구분) |
+| [ ] | venture-certification | business | 벤처기업 확인 | 확인 유형·혜택·신청 절차 |
+| [ ] | women-enterprise-certification | business | 여성기업 확인서 | 발급 요건·공공구매 우대 |
+| [ ] | youth-employment-tax-reduction | income | 중소기업 취업자 소득세 감면 | 청년 감면율·기간·신청 (조특법 제30조) |
+| [ ] | childbirth-pension-credit | income | 국민연금 출산크레딧 | 자녀 수별 인정 기간 (military-pension-credit과 구분) |
+| [ ] | loan-interest-cut-request | finance | 금리인하요구권 | 요건·신청 방법·결과 통지 |
+| [ ] | jeonse-fraud-victim-support | finance | 전세사기 피해자 지원 | 피해자 결정·주거·금융 지원 (jeonse-deposit-guarantee와 구분) |
