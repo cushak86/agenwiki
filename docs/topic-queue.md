@@ -120,9 +120,9 @@
 | [x] (2026-12-25) | smart-factory-support | business | 스마트공장 구축 지원 | 중소기업 정부지원 비율·신청 |
 | [x] (2026-12-25) | self-sufficiency-work | income | 자활근로 참여 | 자활급여 유형별 단가·참여 자격 |
 | [x] (2026-12-26) | unemployment-pension-credit | income | 국민연금 실업크레딧 | 구직급여 수급 기간 연금보험료 지원 |
-| [ ] | youth-work-experience | income | 청년 일경험 지원사업 | 참여수당·기업 지원 (2027 시행 여부 확인 후 작성) |
+| [x] (2026-12-27) | youth-work-experience | income | 청년 일경험 지원사업 | 참여수당·기업 지원 (2027 시행 여부 확인 후 작성) |
 | [x] (2026-12-26) | monthly-rent-tax-credit | finance | 월세 세액공제 | 무주택 세대주 공제율·한도 (연말정산 시기, youth-monthly-rent와 구분) |
-| [ ] | pension-savings-tax-credit | finance | 연금저축 IRP 세액공제 | 납입 한도·공제율 |
+| [x] (2026-12-27) | pension-savings-tax-credit | finance | 연금저축 IRP 세액공제 | 납입 한도·공제율 |
 | [ ] | didimseed-account | finance | 디딤씨앗통장 | 아동발달지원계좌 정부 매칭 |
 | [ ] | kosmes-policy-fund | business | 중진공 정책자금 | 중소기업 창업기반·신시장 자금 융자 (semas-policy-fund와 구분) |
 | [ ] | re-startup-package | business | 재도전성공패키지 | 재창업 사업화 지원 (hope-return-package와 구분) |
